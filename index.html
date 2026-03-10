@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Premium Travel Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">WANDERLUST</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search destinations...">
+                <button id="searchBtn" class="btn btn-primary">Search</button>
+                <button id="clearBtn" class="btn btn-secondary">Clear</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="animate-fade-in">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Explore our handpicked selection of the world's most breathtaking beaches, serene temples, and vibrant countries.</p>
+            <a href="#recommendations" class="btn btn-primary" style="padding: 1rem 2.5rem; text-decoration: none;">Explore Now</a>
+        </div>
+    </header>
+
+    <main id="recommendations">
+        <section id="beaches">
+            <div class="section-title">
+                <h2>Breathtaking Beaches</h2>
+                <p>Sun-soaked shores and crystal clear waters.</p>
+            </div>
+            <div class="grid" id="beachGrid">
+                <!-- Beach cards will be here -->
+                <article class="card">
+                    <img src="assets/beach1.png" alt="Tropical Paradise Beach">
+                    <div class="card-content">
+                        <span class="card-category">Beach</span>
+                        <h3 class="card-title">Bora Bora, French Polynesia</h3>
+                        <p class="card-description">Experience the ultimate tropical escape with overwater bungalows and turquoise lagoons.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="assets/beach2.png" alt="Secluded Sunset Beach">
+                    <div class="card-content">
+                        <span class="card-category">Beach</span>
+                        <h3 class="card-title">Anse Source d'Argent, Seychelles</h3>
+                        <p class="card-description">Famous for its unique granite boulders and pink-hued sands at sunset.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="temples">
+            <div class="section-title">
+                <h2>Serene Temples</h2>
+                <p>Ancient wisdom and architectural marvels.</p>
+            </div>
+            <div class="grid" id="templeGrid">
+                <article class="card">
+                    <img src="assets/temple1.png" alt="Majestic Jungle Temple">
+                    <div class="card-content">
+                        <span class="card-category">Temple</span>
+                        <h3 class="card-title">Angkor Wat, Cambodia</h3>
+                        <p class="card-description">The largest religious monument in the world, surrounded by lush jungle and rich history.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="assets/temple2.png" alt="Japanese Pagoda">
+                    <div class="card-content">
+                        <span class="card-category">Temple</span>
+                        <h3 class="card-title">Kinkaku-ji, Japan</h3>
+                        <h4 style="display:none">Temple</h4>
+                        <p class="card-description">The iconic Golden Pavilion, glowing against the backdrop of cherry blossoms and a tranquil pond.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="countries">
+            <div class="section-title">
+                <h2>Vibrant Countries</h2>
+                <p>Immerse yourself in new cultures and landscapes.</p>
+            </div>
+            <div class="grid" id="countryGrid">
+                <article class="card">
+                    <img src="assets/country1.png" alt="Swiss Mountain Village">
+                    <div class="card-content">
+                        <span class="card-category">Country</span>
+                        <h3 class="card-title">Switzerland</h3>
+                        <p class="card-description">Explore snow-capped peaks, pristine lakes, and charming cobblestone villages.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="assets/country2.png" alt="Mediterranean Coastal City">
+                    <div class="card-content">
+                        <span class="card-category">Country</span>
+                        <h3 class="card-title">Greece</h3>
+                        <p class="card-description">Discover the cradle of Western civilization with its stunning islands and ancient ruins.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Wanderlust Travel. All rights reserved.</p>
+            <p>Your guide to the world's most beautiful destinations.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
